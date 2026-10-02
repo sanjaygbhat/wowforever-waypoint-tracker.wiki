@@ -19,6 +19,16 @@ Interface/AddOns/WaypointTracker_Data/WaypointTracker_Data.toc
 
 The data folder supplies Find's database. It loads when you first open Find. Keep both folders from the same release. Your personal settings and discoveries live separately in SavedVariables; keep those when updating.
 
+## Install through WowUp
+
+WowUp's [2.24 beta releases](https://github.com/WowUp/WowUp/releases) include Forever support. In a version with Forever support, select your Forever installation, open **Get Addons → Install from URL**, and paste:
+
+```text
+https://github.com/sanjaygbhat/wowforever-waypoint-tracker
+```
+
+The [official WowUp guide](https://wowup.io/guide/get-addons/overview) documents GitHub installation from a tagged release with a packaged ZIP. Waypoint Tracker supplies that ZIP with both addon folders. Select the repository URL rather than a direct ZIP URL so WowUp can track releases. Check that both addon folders are enabled after installation.
+
 ## Set your first waypoint
 
 - **Coordinates:** `/way 42 65` uses your current zone. For another zone: `/way Westfall 56.3 47.1 Sentinel Hill`.
