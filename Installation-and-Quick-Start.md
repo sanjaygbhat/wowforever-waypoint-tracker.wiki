@@ -1,0 +1,41 @@
+[Home](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki) · [Install & quick start](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Installation-and-Quick-Start) · [Commands & options](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Commands-and-Options) · [Troubleshooting](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Troubleshooting-and-Compatibility) · [Discoveries & privacy](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Discoveries-Privacy-and-Contributing)
+
+# Installation & Quick Start
+
+## Install both folders
+
+Download **WaypointTracker-v1.0.0.zip** from [the GitHub release](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/releases/tag/v1.0.0), or select the **Forever 1.60.1** release in your addon manager when it is available.
+
+1. Extract the ZIP into your Forever **Interface/AddOns** folder. During the beta this is `World of Warcraft/_classic_beta_/Interface/AddOns/`.
+2. Check that these files are directly inside the two addon folders:
+
+```text
+Interface/AddOns/WaypointTracker/WaypointTracker.toc
+Interface/AddOns/WaypointTracker_Data/WaypointTracker_Data.toc
+```
+
+3. Start or restart the game. In the character-selection **AddOns** list, enable **Waypoint Tracker** and its data addon.
+4. Type `/wp` in game. After updating an existing installation, `/reload` reloads it.
+
+The data folder supplies Find's database. It loads when you first open Find. Keep both folders from the same release. Your personal settings and discoveries live separately in SavedVariables; keep those when updating.
+
+## Set your first waypoint
+
+- **Coordinates:** `/way 42 65` uses your current zone. For another zone: `/way Westfall 56.3 47.1 Sentinel Hill`.
+- **Window:** type `/wp`, choose a zone, enter X/Y and press **Set Waypoint**. Pasting `45.2 67.8` into X fills both boxes.
+- **Map:** hold **Ctrl** and **right-click** the world map.
+- **Where you stand:** `/wp here`.
+
+The arrow shows your destination and distance. On arrival it can play a sound, remove the waypoint and select the next closest one; adjust these in **Show more options**.
+
+![Waypoint arrow and distance in game](https://raw.githubusercontent.com/sanjaygbhat/wowforever-waypoint-tracker/main/docs/screenshots/01-arrow.jpg)
+
+## Find a destination
+
+Open **Find** with `/wp find` or the window's **Quests**, **NPCs**, **Enemies** or **Objects** buttons. Search, select a result and double-click it or press **Take me there**. Use the faction and zone filters to narrow results. The **Nearest** buttons find services such as a mailbox, innkeeper or repair vendor.
+
+## Share a spot
+
+Press **Share** beside a waypoint, or use `/wp share` for your current position. Choose a chat channel; the chat box opens with a clickable map pin ready for you to send. Friends can use that pin without installing the addon.
+
+Next: [Commands & Options](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Commands-and-Options).
