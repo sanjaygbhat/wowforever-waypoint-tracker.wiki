@@ -6,7 +6,7 @@
 
 During play, Waypoint Tracker notices NPCs and enemies, their titles and locations, vendor stock, quest givers and hand-ins, services, mailboxes and item drops. Find combines the shipped database, shared discoveries included in releases and your observations. What you see in game takes precedence.
 
-Only new or changed information is kept locally. You can turn learning off in **Show more options**.
+Only new or changed information is kept locally. Learning is the **Learn NPCs, quests and objects as I play** setting under **General** in **Show more options**.
 
 ## What stays private
 
@@ -38,4 +38,4 @@ One player copies the **Share discoveries** export. The other opens **Import** i
 
 Close the game before backing up `WTF/Account/<account>/SavedVariables/WaypointTracker.lua`. Keep a copy of your own file before making manual changes.
 
-[GitHub issues](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/issues) are also the place for reproducible bugs, translation suggestions and feature ideas. Include concrete steps and remove private information from screenshots or attachments. Source is available under the [MIT licence](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/blob/main/LICENSE).
+[GitHub issues](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/issues) are also the place for questions, translation suggestions and feature ideas. Remove private information from screenshots or attachments. Source is available under the [MIT licence](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/blob/main/LICENSE).

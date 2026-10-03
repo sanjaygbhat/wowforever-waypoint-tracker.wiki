@@ -21,7 +21,7 @@
 | `/wp arrow` | Show or hide the arrow |
 | `/wp help` | Show the command list in game |
 
-Zone names follow your game client's language. Partial zone names work. If another addon has registered `/way`, use Waypoint Tracker's window and `/wp` commands.
+Zone names follow your game client's language. Partial zone names work. If another addon already uses `/way`, Waypoint Tracker leaves it to that addon and tells you once. `/wp` does the same things.
 
 ## Move and resize the arrow
 
@@ -35,14 +35,13 @@ The text has its own size and visibility settings. Enable **Move the text separa
 
 The basic window has arrow visibility, size, movement and reset. **Show more options** opens the rest:
 
-| Area | Useful controls |
+| Section | Controls |
 |---|---|
-| Arrow | Distance-based colours, facing-based colours or one colour; fading; hide in combat or on flight paths |
-| Text | Name, distance and time-to-arrive; size, visibility and independent placement |
-| Arrival | Arrival distance, sound, removal and selecting the next closest waypoint |
-| Maps | World-map/minimap pins, map coordinates, Ctrl + Right-click and following the game's map pins |
-| General | Corpse direction, closest waypoint, remembered waypoints, metres, minimap button and integrations |
-| Learning | Turn local discovery learning on or off |
+| Arrow Display | Gold far away, green when facing it, or one colour you pick; fade when heading the right way; hide during combat or on flight paths |
+| Arrow Text | Text size and visibility; show the name, distance and time to arrive; move the text separately |
+| When You Arrive | Arrival distance, remove the waypoint, play a sound, then point to the next closest waypoint |
+| Maps | World map and minimap pins, the minimap edge, coordinates on the world map, Ctrl + Right-click, a box with your coordinates, following the game's map pins |
+| General | Point to the quest you're tracking, point to your corpse, always point to the closest waypoint, remember waypoints, minimap button, chat messages, metres, let other addons set waypoints, also show the game's own map pin, and **Learn NPCs, quests and objects as I play** |
 
 **Reset All Settings** restores settings while keeping your waypoints. Options also appear under **Options → AddOns → Waypoint Tracker**. In **Key Bindings → AddOns**, bind actions such as opening Find or sharing your location.
 

@@ -4,7 +4,7 @@
 
 ## Install both folders
 
-Download **WaypointTracker-v1.0.0.zip** from [the GitHub release](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/releases/tag/v1.0.0), or select the **Forever 1.60.1** release in your addon manager when it is available.
+Download **WaypointTracker-v1.0.0.zip** from [the GitHub release](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/releases/tag/v1.0.0), or install it with the [CurseForge](https://www.curseforge.com/wow/addons/waypoint-tracker) app (World of Warcraft > **Forever**) or from [Wago](https://addons.wago.io/addons/waypoint-tracker).
 
 1. Extract the ZIP into your Forever **Interface/AddOns** folder. During the beta this is `World of Warcraft/_classic_beta_/Interface/AddOns/`.
 2. Check that these files are directly inside the two addon folders:
@@ -14,14 +14,14 @@ Interface/AddOns/WaypointTracker/WaypointTracker.toc
 Interface/AddOns/WaypointTracker_Data/WaypointTracker_Data.toc
 ```
 
-3. Start or restart the game. In the character-selection **AddOns** list, enable **Waypoint Tracker** and its data addon.
+3. Start or restart the game. In the character-selection **AddOns** list, enable **Waypoint Tracker** and **Waypoint Tracker (database)**.
 4. Type `/wp` in game. After updating an existing installation, `/reload` reloads it.
 
 The data folder supplies Find's database. It loads when you first open Find. Keep both folders from the same release. Your personal settings and discoveries live separately in SavedVariables; keep those when updating.
 
 ## Install through WowUp
 
-WowUp's [2.24 beta releases](https://github.com/WowUp/WowUp/releases) include Forever support. In a version with Forever support, select your Forever installation, open **Get Addons → Install from URL**, and paste:
+WowUp's [2.24 beta releases](https://github.com/WowUp/WowUp/releases) support WoW Forever. Select your Forever installation, open **Get Addons → Install from URL**, and paste:
 
 ```text
 https://github.com/sanjaygbhat/wowforever-waypoint-tracker

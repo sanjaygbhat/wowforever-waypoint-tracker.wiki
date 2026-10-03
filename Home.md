@@ -12,7 +12,7 @@ Waypoint Tracker adds a 3D waypoint arrow, coordinate commands, a quest/NPC/item
 |---|---|
 | Install the addon and set your first waypoint | [Installation & Quick Start](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Installation-and-Quick-Start) |
 | Look up a command or adjust the arrow | [Commands & Options](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Commands-and-Options) |
-| Fix a missing arrow, database or misplaced spot | [Troubleshooting & Compatibility](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Troubleshooting-and-Compatibility) |
+| Check your install, the arrow and Find | [Troubleshooting & Compatibility](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Troubleshooting-and-Compatibility) |
 | Share discoveries or understand what stays local | [Discoveries, Privacy & Contributing](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Discoveries-Privacy-and-Contributing) |
 
 ## The first minute
@@ -20,13 +20,14 @@ Waypoint Tracker adds a 3D waypoint arrow, coordinate commands, a quest/NPC/item
 1. Type `/wp` to open the window.
 2. Type `/way 42 65` to set a waypoint in your current zone, or hold **Ctrl** and **right-click** the world map.
 3. Follow the arrow. It changes from gold to green as you approach.
-4. Open **Find** to search a quest, NPC, enemy, object or item; double-click a result to travel to its closest known spot.
+4. Open **Find** to search a quest, NPC, enemy, object or item; double-click a result and the arrow points to its closest spot.
 
 ## Downloads and help
 
 - [GitHub release v1.0.0](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/releases/tag/v1.0.0)
 - [CurseForge](https://www.curseforge.com/wow/addons/waypoint-tracker) · [Wago Addons](https://addons.wago.io/addons/waypoint-tracker)
-- [Report a problem or suggest an improvement](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/issues)
+- [Website](https://sanjaygbhat.github.io/wowforever-waypoint-tracker/)
+- [Questions, ideas and translations](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/issues)
 - [Source and MIT licence](https://github.com/sanjaygbhat/wowforever-waypoint-tracker)
 
 [Home](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki) · [Install & quick start](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Installation-and-Quick-Start) · [Commands & options](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Commands-and-Options) · [Troubleshooting](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Troubleshooting-and-Compatibility) · [Discoveries & privacy](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Discoveries-Privacy-and-Contributing)

@@ -6,26 +6,26 @@
 
 This release targets **World of Warcraft: Forever 1.60.1**, addon interface **16001**. Select the Forever release in your addon manager. During the beta, check the `_classic_beta_/Interface/AddOns` folder rather than another game installation.
 
-Make sure both **WaypointTracker** and **WaypointTracker_Data** are enabled, and that their TOC files sit directly inside those folders. A ZIP wrapper folder adds an unwanted extra level. Restart the game after first installing the folders.
+Make sure both **WaypointTracker** and **WaypointTracker_Data** are enabled, and that their TOC files sit directly inside those folders. If unzipping made an extra folder around them, move the two folders up into `AddOns`. Restart the game after first installing the folders.
 
-## The arrow is missing
+## Showing the arrow
 
 1. Set a destination with `/way 42 65` or **Set Waypoint** in `/wp`.
 2. Check **Show the arrow**. Review **Hide during combat** and **Hide on flight paths** if it disappears only in those situations.
 3. Use **Reset** or **Esc → Edit Mode** if the arrow has moved off screen.
-4. A completed waypoint is removed by default. Set another destination or change the arrival options.
+4. Arriving removes the waypoint by default. Set another destination, or change **When You Arrive** in the options.
 
-If the window opens without a waypoint, its preview arrow lets you adjust placement and size.
+While the window is open with no waypoint, a preview arrow lets you adjust placement and size.
 
-## Find has no database or misses a result
+## Getting the most from Find
 
 Check that **WaypointTracker_Data** is installed and enabled. The database loads on demand when Find first opens. Try the **All** tab, clear the zone/faction filters and search part of the name. Forever quest names are learned from the game in the background during the first minutes of play.
 
-Find combines shipped data with your local observations and shared discoveries. To fix an incorrect spawn, select the result and use **Wrong spot? Correct it**. Details are in [Discoveries & Privacy](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Discoveries-Privacy-and-Contributing).
+Find combines shipped data with your local observations and shared discoveries. To correct a spot, select the result and use **Wrong spot? Correct it**. Details are in [Discoveries & Privacy](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/wiki/Discoveries-Privacy-and-Contributing).
 
-## A chat command opens another addon
+## `/way` and other addons
 
-Waypoint Tracker leaves existing `/way` registrations alone. Open its window with `/wp`, or use its own commands such as `/wp find`, `/wp here` and `/wp share`.
+If another addon already uses `/way`, Waypoint Tracker leaves it to that addon and tells you once. `/wp` does the same things: `/wp find`, `/wp here`, `/wp share` and the rest.
 
 ## How do map pins and integrations work?
 
@@ -35,6 +35,6 @@ The arrow can follow the game's own map pin and pin links clicked in chat. Check
 
 Update both addon folders from the same release. Keep your `WTF` folder and SavedVariables. Before a manual backup, close the game and copy `WTF/Account/<account>/SavedVariables/WaypointTracker.lua`. That file also contains settings, so review it before attaching it publicly.
 
-## Report a reproducible problem
+## Get help
 
-[Open a GitHub issue](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/issues) with your addon version, client build, steps, expected result and what happened. Include the error text or a useful screenshot. Remove personal details from attachments. For a wrong location, include the zone and coordinates or use the discovery-sharing form.
+[Open a GitHub issue](https://github.com/sanjaygbhat/wowforever-waypoint-tracker/issues) with your addon version, client build and the steps you took. A screenshot helps. Remove personal details from attachments. For a wrong location, include the zone and coordinates or use the discovery-sharing form.
